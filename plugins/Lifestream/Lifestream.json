@@ -1,9 +1,9 @@
 {
-  "Author": "NightmareXIV / NiGuangOwO（汉化&适配）",
+  "Author": "NightmareXIV",
   "Name": "Lifestream",
   "InternalName": "Lifestream",
-  "AssemblyVersion": "2.6.0.5",
-  "Description": "- 一键传送到任何服务器或以太水晶目的地\n- 单击区域地图内的以太水晶以传送到它们",
+  "AssemblyVersion": "2.6.0.13",
+  "Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/NightmareXIV/Lifestream",
   "DalamudApiLevel": 15,
@@ -12,6 +12,6 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/icons/lifestream.png",
-  "Punchline": "一个加速以太水晶旅行和跨服的插件。",
+  "Punchline": "快捷使用都市传送网与跨界传送。",
   "AcceptsFeedback": false
 }
