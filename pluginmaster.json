@@ -1,20 +1,22 @@
 [
     {
-        "Author": "Asteria Nocturna",
+        "Author": "Asteria Nocturna, NiGuangOwO（本地化适配）",
         "Name": "Divination.AetheryteLinkInChat",
-        "Punchline": "快速传送以进行怪物狩猎和寻宝！",
-        "Description": "从游戏聊天信息的地图链接，中显示一个传送链接到最近的以太之光的链接。输入 /alic 来配置插件。",
+        "Punchline": "点击聊天中的传送链接，快速前往狩猎和寻宝地点。",
+        "Description": "为游戏内聊天消息中的地图坐标添加传送链接，点击即可传送到最近的以太之晶。输入 /alic 打开设置。",
         "Tags": [
-            "teleporter"
+            "传送",
+            "狩猎",
+            "寻宝"
         ],
         "InternalName": "AetheryteLinkInChat",
-        "AssemblyVersion": "7.5.0.0",
+        "AssemblyVersion": "7.5.2.0",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
         "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/AetheryteLinkInChat/latest.zip",
         "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/AetheryteLinkInChat/latest.zip",
         "DownloadCount": 0,
-        "LastUpdate": "1793885668"
+        "LastUpdate": "1796480882"
     },
     {
         "Author": "Asteria Nocturna",

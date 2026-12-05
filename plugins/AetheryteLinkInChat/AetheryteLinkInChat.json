@@ -1,12 +1,14 @@
 {
-  "Author": "Asteria Nocturna",
+  "Author": "Asteria Nocturna, NiGuangOwO（本地化适配）",
   "Name": "Divination.AetheryteLinkInChat",
   "InternalName": "AetheryteLinkInChat",
-  "AssemblyVersion": "7.5.0.0",
-  "Description": "从游戏聊天信息的地图链接，中显示一个传送链接到最近的以太之光的链接。输入 /alic 来配置插件。",
+  "AssemblyVersion": "7.5.2.0",
+  "Description": "为游戏内聊天消息中的地图坐标添加传送链接，点击即可传送到最近的以太之晶。输入 /alic 打开设置。",
   "ApplicableVersion": "any",
   "Tags": [
-    "teleporter"
+    "传送",
+    "狩猎",
+    "寻宝"
   ],
   "CategoryTags": [
     "utility"
@@ -16,6 +18,6 @@
   "LoadSync": false,
   "CanUnloadAsync": false,
   "LoadPriority": 0,
-  "Punchline": "快速传送以进行怪物狩猎和寻宝！",
+  "Punchline": "点击聊天中的传送链接，快速前往狩猎和寻宝地点。",
   "AcceptsFeedback": true
 }
