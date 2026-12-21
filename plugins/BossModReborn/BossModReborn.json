@@ -2,7 +2,7 @@
   "Author": "The Combat Reborn Team / NiGuangOwO（本地化适配）",
   "Name": "BossMod Reborn",
   "InternalName": "BossModReborn",
-  "AssemblyVersion": "7.5.8.32",
+  "AssemblyVersion": "7.5.8.34",
   "Description": "提供 Boss 战斗雷达、机制辅助、冷却规划和战斗回放分析。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
