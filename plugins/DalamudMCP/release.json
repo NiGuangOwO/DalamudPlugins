@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "NiGuangOwO/DalamudMCP",
-  "tag": "v1.0.0.72",
-  "version": "1.0.0.72",
+  "tag": "v1.0.0.73",
+  "version": "1.0.0.73",
   "assetName": "latest.zip",
-  "downloadUrl": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.72/latest.zip",
-  "sha256": "c6f34789824f3ea5d9fbbf625fa13f9123a5fddfa6652a3b7530ad8843d857bd",
-  "publishedAt": "2026-12-19T12:29:41Z",
-  "publishedAtUnix": 1797683381
+  "downloadUrl": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.73/latest.zip",
+  "sha256": "50fdad23f5424fe9a931039b2c21421e91c33b6612f4bf73763aaf41649920f9",
+  "publishedAt": "2026-12-21T06:36:05Z",
+  "publishedAtUnix": 1797834965
 }
