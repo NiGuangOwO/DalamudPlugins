@@ -1,24 +1,24 @@
 {
-  "Author": "53m1k0l0n/Gidedin (Puni.sh) / NiGuangOwO (本地化)",
+  "Author": "53m1k0l0n/Gidedin (Puni.sh), NiGuangOwO（本地化适配）",
   "Name": "LazyLoot",
   "InternalName": "LazyLoot",
-  "AssemblyVersion": "5.3.3.3",
-  "Description": "LazyLoot plugin.",
+  "AssemblyVersion": "5.4.0.0",
+  "Description": "使用命令或自动规则处理战利品，可选需求、贪婪或放弃。\n支持自定义掷骰延迟，以及通过聊天栏和弹窗显示结果。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
   "Tags": [
-    "plugin",
-    "loot",
-    "utility",
-    "other"
+    "插件",
+    "战利品",
+    "工具",
+    "其他"
   ],
   "DalamudApiLevel": 15,
   "LoadRequiredState": 0,
   "LoadSync": false,
   "CanUnloadAsync": false,
   "LoadPriority": 0,
-  "IconUrl": "https://s3.puni.sh/media/plugin/9/icon-zjun2qgmfbe.png",
-  "Punchline": "一(自)键(动)Roll点用的 (在线安装Only)",
-  "Changelog": "- 7.5",
+  "IconUrl": "https://puni.sh/api/plugins/icon/9",
+  "Punchline": "自动处理任务中的战利品。",
+  "Changelog": "- 更新界面主题",
   "AcceptsFeedback": true
 }

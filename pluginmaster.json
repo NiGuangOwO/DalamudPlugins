@@ -313,27 +313,27 @@
         "LastUpdate": "1793885668"
     },
     {
-        "Author": "53m1k0l0n/Gidedin (Puni.sh) / NiGuangOwO (本地化)",
+        "Author": "53m1k0l0n/Gidedin (Puni.sh), NiGuangOwO（本地化适配）",
         "Name": "LazyLoot",
-        "Punchline": "一(自)键(动)Roll点用的 (在线安装Only)",
-        "Description": "LazyLoot plugin.",
+        "Punchline": "自动处理任务中的战利品。",
+        "Description": "使用命令或自动规则处理战利品，可选需求、贪婪或放弃。\n支持自定义掷骰延迟，以及通过聊天栏和弹窗显示结果。",
         "Tags": [
-            "plugin",
-            "loot",
-            "utility",
-            "other"
+            "插件",
+            "战利品",
+            "工具",
+            "其他"
         ],
         "InternalName": "LazyLoot",
         "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-        "Changelog": "- 7.5",
-        "AssemblyVersion": "5.3.3.3",
+        "Changelog": "- 更新界面主题",
+        "AssemblyVersion": "5.4.0.0",
         "ApplicableVersion": "any",
         "DalamudApiLevel": 15,
-        "IconUrl": "https://s3.puni.sh/media/plugin/9/icon-zjun2qgmfbe.png",
+        "IconUrl": "https://puni.sh/api/plugins/icon/9",
         "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/LazyLoot/latest.zip",
         "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/LazyLoot/latest.zip",
         "DownloadCount": 0,
-        "LastUpdate": "1793885668"
+        "LastUpdate": "1797859012"
     },
     {
         "Author": "53m1k0l0n/Gidedin (Puni.sh) / NiGuangOwO (本地化)",
