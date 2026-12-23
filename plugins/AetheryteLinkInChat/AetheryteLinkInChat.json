@@ -2,7 +2,7 @@
   "Author": "Asteria Nocturna, NiGuangOwO（本地化适配）",
   "Name": "Divination.AetheryteLinkInChat",
   "InternalName": "AetheryteLinkInChat",
-  "AssemblyVersion": "7.5.2.0",
+  "AssemblyVersion": "7.5.2.2",
   "Description": "为游戏内聊天消息中的地图坐标添加传送链接，点击即可传送到最近的以太之晶。输入 /alic 打开设置。",
   "ApplicableVersion": "any",
   "Tags": [
