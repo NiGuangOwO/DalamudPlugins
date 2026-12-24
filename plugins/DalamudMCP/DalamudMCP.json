@@ -2,7 +2,7 @@
   "Author": "NiGuangOwO",
   "Name": "DalamudMCP",
   "InternalName": "DalamudMCP",
-  "AssemblyVersion": "1.0.0.73",
+  "AssemblyVersion": "1.0.0.74",
   "Description": "通过 MCP 连接 AI 助手与 FINAL FANTASY XIV，提供状态读取、界面调试、日志与插件检查等工具。\n安装后输入 /dalamudmcp 打开设置；默认只读，修改游戏状态需手动开启。\n\nConnect AI agents to FINAL FANTASY XIV over MCP for plugin development, debugging, and in-game validation.\nRun /dalamudmcp for settings. Read-only by default; mutating tools require opt-in.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
