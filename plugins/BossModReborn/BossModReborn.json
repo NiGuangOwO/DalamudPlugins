@@ -1,9 +1,9 @@
 {
-  "Author": "The Combat Reborn Team",
+  "Author": "The Combat Reborn Team / NiGuangOwO（本地化适配）",
   "Name": "BossMod Reborn",
   "InternalName": "BossModReborn",
   "AssemblyVersion": "7.5.8.37",
-  "Description": "A bunch of utilities to simplify boss mechanics",
+  "Description": "提供 Boss 战斗雷达、机制辅助、冷却规划和战斗回放分析。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
   "Tags": [
@@ -26,6 +26,6 @@
     "https://raw.githubusercontent.com/FFXIV-CombatReborn/BossmodReborn/master/Data/image3.png"
   ],
   "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
-  "Punchline": "Don't fail at raid mechanics anymore",
+  "Punchline": "Boss 战斗机制辅助工具",
   "AcceptsFeedback": true
 }

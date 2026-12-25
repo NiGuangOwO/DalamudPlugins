@@ -136,10 +136,10 @@
         "LastUpdate": "1793885668"
     },
     {
-        "Author": "The Combat Reborn Team",
+        "Author": "The Combat Reborn Team / NiGuangOwO（本地化适配）",
         "Name": "BossMod Reborn",
-        "Punchline": "Don't fail at raid mechanics anymore",
-        "Description": "A bunch of utilities to simplify boss mechanics",
+        "Punchline": "Boss 战斗机制辅助工具",
+        "Description": "提供 Boss 战斗雷达、机制辅助、冷却规划和战斗回放分析。",
         "Tags": [
             "combat",
             "boss",
@@ -163,7 +163,7 @@
         "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
         "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
         "DownloadCount": 0,
-        "LastUpdate": "1798190752"
+        "LastUpdate": "1798190937"
     },
     {
         "Author": "The Combat Reborn Team / NiGuangOwO（本地化&适配）",
